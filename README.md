@@ -7,6 +7,8 @@ National Taiwan University · Biomedical Engineering Lab · Fall 2026
 
 BCI Darts is a four-member team's Unity-based interactive system that uses real-time EEG, ECG and hand tracking as complementary control channels. This portfolio contains a focused, data-free extract of the engineering work relevant to my contributions: heartbeat detection and hand tracking. The full game, participant data and EEG training artifacts are deliberately not distributed here.
 
+**Related portfolio:** [Biomedical Signal Acquisition and EEG Analysis](https://github.com/xxxxuuuaan0611-creator/biomedical-signal-acquisition-and-eeg-analysis) covers the preceding course experiments (ECG/EMG analog front ends, signal acquisition, EEG spectral analysis and offline classification).
+
 ## My contributions
 
 - Developed the Python ECG detection program, including causal QRS enhancement, adaptive thresholds, peak confirmation and real-time heartbeat event transmission.
